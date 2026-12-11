@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="154" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="0" y="20" font-size="15" font-weight="600" fill="#58a6ff">Most Used Languages</text>
-<rect x="0.00" y="40" width="254.27" height="8" fill="#3178c6"/>
-<rect x="254.27" y="40" width="118.25" height="8" fill="#e34c26"/>
-<rect x="372.53" y="40" width="31.33" height="8" fill="#f1e05a"/>
-<rect x="403.86" y="40" width="12.22" height="8" fill="#00ADD8"/>
-<rect x="416.08" y="40" width="3.17" height="8" fill="#663399"/>
-<rect x="419.24" y="40" width="0.29" height="8" fill="#8b949e"/>
+<rect x="0.00" y="40" width="255.17" height="8" fill="#3178c6"/>
+<rect x="255.17" y="40" width="117.62" height="8" fill="#e34c26"/>
+<rect x="372.78" y="40" width="31.16" height="8" fill="#f1e05a"/>
+<rect x="403.95" y="40" width="12.15" height="8" fill="#00ADD8"/>
+<rect x="416.10" y="40" width="3.15" height="8" fill="#663399"/>
+<rect x="419.25" y="40" width="0.29" height="8" fill="#8b949e"/>
 <rect x="419.54" y="40" width="0.24" height="8" fill="#8b949e"/>
 <rect x="419.78" y="40" width="0.19" height="8" fill="#f34b7d"/>
 <circle cx="5.0" cy="66" r="5" fill="#3178c6"/>
-<text x="16.0" y="70" font-size="12" fill="#8b949e">TypeScript 60.5%</text>
+<text x="16.0" y="70" font-size="12" fill="#8b949e">TypeScript 60.8%</text>
 <circle cx="215.0" cy="66" r="5" fill="#e34c26"/>
-<text x="226.0" y="70" font-size="12" fill="#8b949e">HTML 28.2%</text>
+<text x="226.0" y="70" font-size="12" fill="#8b949e">HTML 28.0%</text>
 <circle cx="5.0" cy="88" r="5" fill="#f1e05a"/>
-<text x="16.0" y="92" font-size="12" fill="#8b949e">JavaScript 7.5%</text>
+<text x="16.0" y="92" font-size="12" fill="#8b949e">JavaScript 7.4%</text>
 <circle cx="215.0" cy="88" r="5" fill="#00ADD8"/>
 <text x="226.0" y="92" font-size="12" fill="#8b949e">Go 2.9%</text>
 <circle cx="5.0" cy="110" r="5" fill="#663399"/>
