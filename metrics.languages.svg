@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="154" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="0" y="20" font-size="15" font-weight="600" fill="#58a6ff">Most Used Languages</text>
-<rect x="0.00" y="40" width="262.22" height="8" fill="#3178c6"/>
-<rect x="262.22" y="40" width="112.58" height="8" fill="#e34c26"/>
+<rect x="0.00" y="40" width="262.23" height="8" fill="#3178c6"/>
+<rect x="262.23" y="40" width="112.57" height="8" fill="#e34c26"/>
 <rect x="374.81" y="40" width="29.83" height="8" fill="#f1e05a"/>
-<rect x="404.63" y="40" width="11.63" height="8" fill="#00ADD8"/>
+<rect x="404.64" y="40" width="11.63" height="8" fill="#00ADD8"/>
 <rect x="416.27" y="40" width="3.02" height="8" fill="#663399"/>
 <rect x="419.28" y="40" width="0.28" height="8" fill="#8b949e"/>
 <rect x="419.56" y="40" width="0.23" height="8" fill="#8b949e"/>
